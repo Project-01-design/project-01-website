@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PROJECT 01</title>
+  <meta name="description" content="PROJECT 01 — The future of your business starts here.">
+  <meta name="theme-color" content="#eef4fb">
+  <script>document.documentElement.className = 'js';</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="scene__base"></div>
+    <div class="scene__light scene__light--blue"></div>
+    <div class="scene__light scene__light--violet"></div>
+    <div class="scene__light scene__light--pale"></div>
+    <div class="scene__glass">
+      <span class="pane pane--a"></span>
+      <span class="pane pane--b"></span>
+      <span class="pane pane--c"></span>
+    </div>
+    <div class="scene__lines"></div>
+    <div class="scene__vignette"></div>
+  </div>
+
+  <div class="burst" aria-hidden="true"></div>
+
+  <main class="stage" id="intro-stage">
+    <section class="intro">
+      <h1 class="intro__title">PROJECT 01</h1>
+      <p class="intro__tagline">The future of your business starts here.</p>
+      <button class="enter" type="button" id="enter">
+        <span class="enter__label">ENTER PROJECT 01</span>
+      </button>
+    </section>
+  </main>
+
+  <div class="takeover" aria-hidden="true"></div>
+
+  <div class="home" id="home" inert>
+    <main class="home__inner">
+      <header class="home__head">
+        <h2 class="home__title reveal" id="home-title" tabindex="-1" style="--d:.6s">PROJECT 01</h2>
+        <p class="home__desc reveal" style="--d:.8s">Thoughtfully designed websites and social media solutions, built to move your business forward.</p>
+      </header>
+
+      <section class="services" aria-label="Services">
+        <article class="card card--web reveal" tabindex="0" style="--d:1s">
+          <div class="card__visual" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3 class="card__title">Website Design</h3>
+          <p class="card__text">Modern websites, thoughtfully designed to make your business stand out.</p>
+        </article>
+        <article class="card card--social reveal" tabindex="0" style="--d:1.1s">
+          <div class="card__visual" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3 class="card__title">Social Media Management</h3>
+          <p class="card__text">Creative social media management to help your brand build its presence.</p>
+        </article>
+        <section class="contact reveal" aria-labelledby="contact-title" style="--d:1.25s">
+          <div class="contact__copy">
+            <h3 class="contact__title" id="contact-title">Let's work together.</h3>
+            <p class="contact__text">Have a project in mind? We'd love to hear about it. Let's arrange a conversation and explore what's possible.</p>
+          </div>
+          <a class="book" href="contact.html">BOOK A CALL</a>
+        </section>
+      </section>
+
+      <footer class="home__foot reveal" style="--d:1.4s">&copy; PROJECT 01</footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
